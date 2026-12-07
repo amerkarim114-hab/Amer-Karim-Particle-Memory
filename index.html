@@ -249,7 +249,7 @@
     target.addEventListener('touchmove', (e) => {
       if (e.touches[0]) set(e.touches[0].clientX, e.touches[0].clientY);
     }, { passive: true });
-    p.x = window.innerWidth / 2; p.y = window.innerHeight * 0.45;
+    p.x = -2000; p.y = -2000;
     p.px = p.x; p.py = p.y;
     return p;
   };
@@ -327,7 +327,7 @@
       const a = sets[0][i % sets[0].length];
       parts.push({
         x: Math.random() * W, y: Math.random() * H, vx: 0, vy: 0,
-        s: C.rand(.7, 1.5), ph: Math.random() * 6.28,
+        s: C.rand(1.7, 2.8), ph: Math.random() * 6.28,
         i: i
       });
     }
@@ -436,4 +436,4 @@
 })();
 </script>
 </body>
-   </html>
+     </html>
